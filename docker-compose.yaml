@@ -1,0 +1,9 @@
+services:
+  inovar:
+    # image: my-app:latest
+    build: .
+    container_name: inovar_consulta
+    env_file:
+      - ./.env
+    volumes:
+      - ./credentials.json:/root/credentials.json:ro

@@ -1,0 +1,8 @@
+services:
+  inovar_camila:
+    image: celsosantos/inovar_consulta:latest
+    container_name: inovar_camila
+    env_file:
+      - ./.env
+    volumes:
+      - ./credentials.json:/root/credentials.json:ro
